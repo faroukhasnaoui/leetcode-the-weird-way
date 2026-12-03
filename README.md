@@ -7,7 +7,7 @@ piece of math. Every solution is tested and comes with a video explanation anima
 
 | # | Problem | Usual way | Weird way | Code | Video |
 |---|---|---|---|---|---|
-| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hash map | Generating functions + FFT | [0001-two-sum](problems/0001-two-sum) | coming soon |
+| 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hash map | Generating functions + FFT | [0001-two-sum](problems/0001-two-sum) | [Link](https://youtu.be/hB8TNHhyqFQ?si=_hX0VzSaqA8fWR4J) |
 
 ## Structure
 

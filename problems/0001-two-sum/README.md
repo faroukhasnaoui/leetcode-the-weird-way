@@ -1,6 +1,6 @@
 # 1. Two Sum · solved with polynomials
 
-[Problem on LeetCode](https://leetcode.com/problems/two-sum/) · Easy · 🎬 Video: *coming soon*
+[Problem on LeetCode](https://leetcode.com/problems/two-sum/) · Easy · [🎬 Video](https://youtu.be/hB8TNHhyqFQ?si=_hX0VzSaqA8fWR4J)
 
 > Given an array `nums` and a `target`, return the indices of the two numbers that add up to `target`.
 > Exactly one solution exists, and you may not use the same element twice.
