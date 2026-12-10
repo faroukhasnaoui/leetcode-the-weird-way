@@ -8,8 +8,11 @@ piece of math. Every solution is tested and comes with a video explanation anima
 | # | Problem | Usual way | Weird way | Code | Video |
 |---|---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hash map | Generating functions + FFT | [0001-two-sum](problems/0001-two-sum) | [Link](https://youtu.be/hB8TNHhyqFQ?si=_hX0VzSaqA8fWR4J) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Sliding window | Running maximum: a staircase under a diagonal | [0003-longest-substring-without-repeating-characters](problems/0003-longest-substring-without-repeating-characters) | [Link](VIDEO_LINK) |
 
 ## Structure
+
+Each problem has its own folder:
 
 ```
 problems/
@@ -18,14 +21,21 @@ problems/
     hashmap.py         the usual solution (LeetCode format)
     solution.py        the weird solution (LeetCode format)
     test_solution.py   examples + random tests against brute force
+  0003-longest-substring-without-repeating-characters/
+    README.md
+    sliding_window.py  the usual solution
+    solution.py        the weird solution
+    test_solution.py
 ```
 
 ## Run the tests
 
+Every folder has its own `test_solution.py`, so run them folder by folder:
+
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
-pytest -q
+for d in problems/*/; do (cd "$d" && pytest -q); done
 ```
 
 ## License
