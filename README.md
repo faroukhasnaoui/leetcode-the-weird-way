@@ -8,7 +8,7 @@ piece of math. Every solution is tested and comes with a video explanation anima
 | # | Problem | Usual way | Weird way | Code | Video |
 |---|---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hash map | Generating functions + FFT | [0001-two-sum](problems/0001-two-sum) | [Link](https://youtu.be/hB8TNHhyqFQ?si=_hX0VzSaqA8fWR4J) |
-| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Sliding window | Running maximum: a staircase under a diagonal | [0003-longest-substring-without-repeating-characters](problems/0003-longest-substring-without-repeating-characters) | [Link](VIDEO_LINK) |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Sliding window | Running maximum: a staircase under a diagonal | [0003-longest-substring-without-repeating-characters](problems/0003-longest-substring-without-repeating-characters) | [Link](https://www.youtube.com/watch?v=U9tvkhYR8Gs) |
 
 ## Structure
 
