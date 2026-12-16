@@ -1,6 +1,6 @@
 # 3. Longest Substring Without Repeating Characters · solved with a staircase
 
-[Problem on LeetCode](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · Medium · [🎬 Video](VIDEO_LINK)
+[Problem on LeetCode](https://leetcode.com/problems/longest-substring-without-repeating-characters/) · Medium · [🎬 Video](https://www.youtube.com/watch?v=U9tvkhYR8Gs)
 
 > Given a string `s`, find the length of the longest substring without repeating characters.
 > A substring is contiguous: in `"pwwkew"` the answer is `"wke"`, not the subsequence `"pwke"`.
