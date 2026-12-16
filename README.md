@@ -9,6 +9,7 @@ piece of math. Every solution is tested and comes with a video explanation anima
 |---|---|---|---|---|---|
 | 1 | [Two Sum](https://leetcode.com/problems/two-sum/) | Hash map | Generating functions + FFT | [0001-two-sum](problems/0001-two-sum) | [Link](https://youtu.be/hB8TNHhyqFQ?si=_hX0VzSaqA8fWR4J) |
 | 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Sliding window | Running maximum: a staircase under a diagonal | [0003-longest-substring-without-repeating-characters](problems/0003-longest-substring-without-repeating-characters) | [Link](https://www.youtube.com/watch?v=U9tvkhYR8Gs) |
+| 279 | [Perfect Squares](https://leetcode.com/problems/perfect-squares/) | Dynamic programming | Lagrange's four-square + Legendre's three-square theorems | [0279-perfect-squares](problems/0279-perfect-squares) | [Link](https://www.youtube.com/watch?v=jfqADgxKNKo) |
 
 ## Structure
 
@@ -24,6 +25,11 @@ problems/
   0003-longest-substring-without-repeating-characters/
     README.md
     sliding_window.py  the usual solution
+    solution.py        the weird solution
+    test_solution.py
+  0279-perfect-squares/
+    README.md
+    dp.py              the usual solution
     solution.py        the weird solution
     test_solution.py
 ```
